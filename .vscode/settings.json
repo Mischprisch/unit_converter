@@ -1,0 +1,19 @@
+{
+  "editor.quickSuggestions": {
+    "other": "off",
+    "comments": "off",
+    "strings": "off"
+  },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.inlineSuggest.enabled": false,
+  "[python]": {
+    "editor.suggestOnTriggerCharacters": true
+  },
+  "[html]": {
+    "editor.suggestOnTriggerCharacters": true
+  },
+  "github.copilot.enable": {
+    "*": false
+  },
+  "github.copilot.nextEditSuggestions.enabled": false
+}
