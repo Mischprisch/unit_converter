@@ -4,38 +4,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Unit converter - weight</title>
-    <link rel="stylesheet"  href="styles.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body class="body">
     <div class="wrapper">
         <div class="top">
-            <div>
-                <h1>Unit converter</h1>
-            </div>
-            <div class="units">
+            <h1>Unit converter</h1>
+            <nav class="units" aria-label="Converter type">
                 <h4><a class="units_fontsize" href="index.html">Length</a></h4>
                 <h4><a class="units_fontsize" href="weight.html" aria-current="page">Weight</a></h4>
                 <h4><a class="units_fontsize" href="temperature.html">Temperature</a></h4>
-            </div>
+            </nav>
         </div>
         <div class="bottom">
-            <div class="input">
+            <form class="input" action="/convert/weight" method="post">
                 <div class="text_and_input">
-                    <label for="length_to_convert">Enter the length to convert</label>
-                    <input class="input_box" id="length_to_convert" type="text"/>                
+                    <label for="amount">Enter the weight to convert</label>
+                    <input class="input_box" id="amount" name="amount" type="number" min="0" step="any" required>
                 </div>
                 <div class="text_and_input">
-                    <label for="unit_from">Unit to convert from</label>
-                    <input class="input_box" id="unit_from" type="text"/>
+                    <label for="from_unit">Unit to convert from</label>
+                    <select class="input_box" id="from_unit" name="from" required>
+                        <option value="" selected disabled>Choose a unit</option>
+                        <option value="milligram">Milligrams (mg)</option>
+                        <option value="gram">Grams (g)</option>
+                        <option value="kilogram">Kilograms (kg)</option>
+                        <option value="ounce">Ounces (oz)</option>
+                        <option value="pound">Pounds (lb)</option>
+                    </select>
                 </div>
                 <div class="text_and_input">
-                    <label for="unit_to">Unit to convert to</label>
-                    <input class="input_box" id="unit_to" type="text"/>  
+                    <label for="to_unit">Unit to convert to</label>
+                    <select class="input_box" id="to_unit" name="to" required>
+                        <option value="" selected disabled>Choose a unit</option>
+                        <option value="milligram">Milligrams (mg)</option>
+                        <option value="gram">Grams (g)</option>
+                        <option value="kilogram">Kilograms (kg)</option>
+                        <option value="ounce">Ounces (oz)</option>
+                        <option value="pound">Pounds (lb)</option>
+                    </select>
                 </div>
-            </div>
-            <div class="btn_div">
-                <button><a href="./pages/weight_result.html">Convert</a></button>
-            </div>
+                <button type="submit">Convert</button>
+            </form>
         </div>
     </div>
 </body>

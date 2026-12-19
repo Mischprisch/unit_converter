@@ -12,27 +12,21 @@
             <div>
                 <h1>Unit converter</h1>
             </div>
-            <div class="units">
-                <div class="units_fontsize">
-                    <h4><a href="../index.html">Length</a></h4>
-                </div>
-                <div class="units_fontsize">
-                    <h4><a href="../weight.html">Weight</a></h4>
-                </div>
-                <div class="units_fontsize">
-                    <h4><a href="../temperature.html" aria-current="page">Temperature</a></h4>
-                </div>
-            </div>
+            <nav class="units" aria-label="Converter type">
+                <h4><a class="units_fontsize" href="../index.html">Length</a></h4>
+                <h4><a class="units_fontsize" href="../weight.html">Weight</a></h4>
+                <h4><a class="units_fontsize" href="../temperature.html" aria-current="page">Temperature</a></h4>
+            </nav>
         </div>
         <div class="bottom">
             <div class="input">
                 <div class="text_and_input">
                     <label for="temperature_result">Result of your calculation</label>
-                    <output class="input_box result_box" id="temperature_result"></output>
+                    <output class="input_box result_box" id="temperature_result" aria-live="polite">Submit a conversion to see your result.</output>
                 </div>
             </div>
             <div class="btn_div">
-                <button><a href="../temperature.html">Reset</a></button>
+                <a class="button_link" href="../temperature.html">Reset</a>
             </div>
         </div>
     </div>
