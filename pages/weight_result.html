@@ -3,20 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet"  href="styles.css">
+    <title>Unit converter - weight</title>
+    <link rel="stylesheet" href="../styles.css">
 </head>
-<body>
-    <h1>Unit converter</h1>
-    <div>
-        <h4><a href="../index.html">Length</a></h4>
-        <h4><a href="../weight.html">Weight</a></h4>
-        <h4><a href="../temperature.html">Temperature</a></h4>
-    </div>
-    <div>
-        <strong>Result of your calculation</strong>
-        <output></output>
-        <button><a href="../weight.html">Reset</a></button>
+<body class="body">
+    <div class="wrapper result_wrapper">
+        <div class="top">
+            <div>
+                <h1>Unit converter</h1>
+            </div>
+            <div class="units">
+                <div class="units_fontsize">
+                    <h4><a href="../index.html">Length</a></h4>
+                </div>
+                <div class="units_fontsize">
+                    <h4><a href="../weight.html" aria-current="page">Weight</a></h4>
+                </div>
+                <div class="units_fontsize">
+                    <h4><a href="../temperature.html">Temperature</a></h4>
+                </div>
+            </div>
+        </div>
+        <div class="bottom">
+            <div class="input">
+                <div class="text_and_input">
+                    <label for="weight_result">Result of your calculation</label>
+                    <output class="input_box result_box" id="weight_result"></output>
+                </div>
+            </div>
+            <div class="btn_div">
+                <button><a href="../weight.html">Reset</a></button>
+            </div>
+        </div>
     </div>
 </body>
 </html>
